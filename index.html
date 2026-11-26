@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Jude Armah</title>
+  <meta name="description" content="Portfolio of Jude Armah, front-end developer and accounting and finance student in Accra, Ghana.">
+</head>
+<body>
+  <header>
+    <p><strong>Jude Armah</strong></p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section aria-labelledby="hero-title">
+      <h1 id="hero-title">Hi, I'm Jude Armah</h1>
+      <p>Software engineer in training and Accounting and Finance student, based in Accra, Ghana.</p>
+      <p>I build clean, fast websites with HTML, CSS, JavaScript, React and Next.js.</p>
+      <p><a href="projects.html">See my projects</a> or <a href="about.html">learn more about me</a>.</p>
+    </section>
+
+    <section aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>Fields marked with an asterisk (*) are required.</p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Contact form</legend>
+
+          <p>
+            <label for="name">Full name *</label><br>
+            <input type="text" id="name" name="name" required minlength="2" maxlength="80" autocomplete="name">
+          </p>
+
+          <p>
+            <label for="email">Email address *</label><br>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </p>
+
+          <p>
+            <label for="phone">Phone number (optional)</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9+\s\-]{7,15}" placeholder="+233 24 000 0000" autocomplete="tel">
+          </p>
+
+          <p>
+            <label for="topic">Reason for contacting me *</label><br>
+            <select id="topic" name="topic" required>
+              <option value="">Choose one</option>
+              <option value="project">A project or job</option>
+              <option value="collab">Collaboration</option>
+              <option value="feedback">Feedback on my work</option>
+              <option value="other">Something else</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="message">Message *</label><br>
+            <textarea id="message" name="message" rows="6" cols="40" required minlength="10" maxlength="1000"></textarea>
+          </p>
+
+          <p>
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">I agree to be contacted about this message *</label>
+          </p>
+
+          <p><button type="submit">Send message</button></p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Jude Armah. Built with plain HTML5 for Codetrain Africa, Week 1.</p>
+    <p>Accra, Ghana</p>
+  </footer>
+</body>
+</html>

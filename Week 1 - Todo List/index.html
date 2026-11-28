@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List</title>
+  <meta name="description" content="A simple to-do list built with semantic HTML5.">
+</head>
+<body>
+  <header>
+    <h1>My To-Do List</h1>
+  </header>
+
+  <main>
+    <section aria-labelledby="add-title">
+      <h2 id="add-title">Add a task</h2>
+      <form id="task-form" action="#" method="post">
+        <p>
+          <label for="task-text">Task</label><br>
+          <input type="text" id="task-text" name="task" required maxlength="100" placeholder="e.g. Finish HTML assignment">
+        </p>
+        <p>
+          <label for="task-date">Due date</label><br>
+          <input type="date" id="task-date" name="due">
+        </p>
+        <p>
+          <label for="task-priority">Priority</label><br>
+          <select id="task-priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </p>
+        <p><button type="submit">Add</button></p>
+      </form>
+    </section>
+
+    <section aria-labelledby="tasks-title">
+      <h2 id="tasks-title">Tasks</h2>
+      <ul id="task-list">
+        <li>
+          <input type="checkbox" id="task-1" name="task-1">
+          <label for="task-1">Finish the HTML portfolio assignment</label>
+        </li>
+        <li>
+          <input type="checkbox" id="task-2" name="task-2">
+          <label for="task-2">Read the Level 400 auditing notes</label>
+        </li>
+        <li>
+          <input type="checkbox" id="task-3" name="task-3">
+          <label for="task-3">Validate every page with the W3C validator</label>
+        </li>
+        <li>
+          <input type="checkbox" id="task-4" name="task-4">
+          <label for="task-4">Practise a chess puzzle</label>
+        </li>
+        <li>
+          <input type="checkbox" id="task-5" name="task-5">
+          <label for="task-5">Plan this week's workouts</label>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="done-title">
+      <h2 id="done-title">Completed</h2>
+      <ul id="completed-list">
+        <li>
+          <input type="checkbox" id="done-1" name="done-1" checked>
+          <label for="done-1">Set up the todo-list folder</label>
+        </li>
+        <li>
+          <input type="checkbox" id="done-2" name="done-2" checked>
+          <label for="done-2">Build the page structure</label>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Jude Armah. Part 1 of 4: structure in plain HTML. Styling comes in Week 2.</p>
+  </footer>
+</body>
+</html>
